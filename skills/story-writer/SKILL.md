@@ -1,9 +1,11 @@
 ---
 name: story-writer
-description: Ask what kind of story the user wants, then write, plan, revise or adapt short fiction, novels, screenplays, TikTok POV stories, Roblox-style animated shorts and long-form YouTube scripts. Render finished stories in Blender 3D with environment shading and god rays. Use for story ideas, suspense voiceovers, JohnnyboyRBX-inspired pacing and timed shot lists.
+description: Write, plan, revise or adapt fiction, novels, screenplays, TikTok POV stories, Roblox-style animated shorts and long-form YouTube scripts. Deliver writing by default. Include movement, environment, lighting, animation and art styles, camera angles and perspective in visual scripts. Use for story ideas, suspense voiceovers, JohnnyboyRBX-inspired pacing and timed shot lists.
 ---
 
 # Story Writer
+
+**Writing is the default deliverable.** Finish with the requested text. A script for an animation, a shot list, a written storyboard or a description of camera movement is a writing request. Start [media production](#optional-media-production) only when the user explicitly requests the corresponding media.
 
 ## Ask what to write first
 
@@ -32,6 +34,29 @@ Keep the user's premise, audience, language, tone, length, viewpoint, source mat
 
 For adaptations, keep the source's essential events and apply the destination format. For a custom format, use the closest relevant guidance and honor the requested form. For a writing request in chat, keep notes in the conversation unless the user requests files or is working in an existing manuscript project.
 
+## Visual script directions
+
+For screenplays, animation scripts, Shorts and long-form video scripts, pair the writing with these directions. Use scene headings, action lines and a separate shot list for screenplays. For narrated videos, give a clean narration block and a matching timed shot list. Keep a requested narrower format, such as dialogue only, intact. Leave shot notes out of prose, audio-only scripts and spoken lines.
+
+**Set the style once.** Use the user's choices and existing project details. Label any new choices as suggestions. Describe animation style through how things move (for example, smooth body motion with abrupt stops) and art style through how they look (shapes, texture, materials and palette). For live action, describe performance and visual treatment. Include duration and aspect ratio when relevant.
+
+**Set up each scene.** Establish location, time of day, weather or atmosphere, light source and direction, and the positions of characters, key props, entrances and obstacles. Describe changes as they happen. Carry positions and lighting across cuts.
+
+**Write each shot.** Use a shot number or time range. Give the following details in compact lines or table columns:
+
+- **Movement:** Who moves from where to where? Show what triggers the action, the gesture, expression or gaze, contact with a prop, and the reaction or final pose. Include environmental movement when it affects the beat.
+- **Camera perspective:** Label first-person POV and name whose eyes we see through, or label third-person and place the camera outside the action. An over-the-shoulder shot is third-person. Narration using “I” or “you” does not determine the camera. Mark a change of perspective at the cut and explain what it reveals.
+- **Framing, angle and camera movement:** Specify shot size, angle or height, and a hold or move with a clear endpoint. For example: “Third-person, low wide from the doorway. Track left until the chair hides her hand.”
+- **Timing and cues:** Match the action to a line, pause or sound. Note the cut or transition when it matters. Keep captions, sound cues and camera instructions separate from the words to record.
+
+Check that the viewpoint can see the intended action, the screen direction and prop positions agree across cuts, and the shot timings fit the script. See [The Class Photo](example.md#shot-list) for a timed example.
+
+## Video runtime
+
+Honor a duration, range or hard limit the user gives. Otherwise, let the story set the length. Write through the payoff, then time the dialogue, action, pauses and reactions at a natural pace. A short can run under or over a minute. Avoid padding a finished scene or rushing the ending to match an example.
+
+Count simultaneous speech and action once. Add time for silent beats that need their own space. Use the end of the last shot as the estimated runtime. When a recording is available, align the shots to the measured speech and keep any opening or closing action outside the narration.
+
 ## Use evidence when needed
 
 - For a supplied video, load `watch`. Use `--engine local --no-whisper` for local clips unless cloud processing is approved. Check the opening, first decision, reversal and last frame against timestamps. For a public post, use `agent-browser` to verify the caption and visible context. Distinguish transcript evidence from visual evidence. If access fails, state the gap and use supplied notes or frames.
@@ -44,12 +69,9 @@ For ideas only, give distinct premises, conflicts and payoffs. For a rewrite, pr
 
 Check that every choice fits what the character knows, the ending fulfills the opening, and the result matches the chosen format, genre and length. Keep production notes out of prose and spoken lines.
 
-Load `story-voice` only when recording is requested. Pass the selected lines to narration and use the measured take when available.
+## Optional media production
 
-## Render finished stories in Blender 3D
+- **Recording:** Only if the user explicitly asks for recorded speech, load `story-voice` and pass just the selected spoken words. Keep the performance notes, alternate hooks, timecodes and shot directions out of the recording. Use measured timings when a take exists.
+- **Visuals:** Only if the user explicitly asks to create an animation, rendered preview or other visual output, load or reuse `jeeph-packs` for that output. Hand over the script, shot list, confirmed preferences and available audio cues once. Keep suggestions distinct from user decisions. Follow the pack's creative questions for any unresolved animation choices.
 
-After writing a complete story in any format, automatically load or reuse `jeeph-packs` and render the story as a Blender 3D animation in the same task. No separate animation request is needed. Keep the written story in its selected format. Pass its beats, shot timing, framing and available audio cues to Production. Use the same route for storyboards and visual previews, matching the requested still or motion format. Reuse an existing handoff once.
-
-Follow the [Blender 3D render contract](../jeeph-packs/references/blender-3d-render-contract.md). Apply [Environment Shading and Finishing](../jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md) with volumetric god rays and readable shadows in every shot. Deliver the editable `.blend` and checked render alongside the writing. If rendering is blocked, deliver the writing and identify the missing render and blocker.
-
-Respect requests limited to text, ideas, outlines, critiques, spoken lines, audio, or skill maintenance. Keep the initial format and genre questions for new stories.
+Treat recording and visuals as independent requests. A request for either one leaves the other off. If requested production is blocked, deliver the writing and explain the blocker.

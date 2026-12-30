@@ -1,6 +1,8 @@
 # Story Writer
 
-**[Download v2.0.0](https://github.com/jeeph12o/tiktok-storyteller/releases/download/v2.0.0/story-writer-v2.0.0.zip)** · [Example script](skills/story-writer/example.md) · [TikTok pacing study](skills/story-writer/reference.md) · [Story Voice](https://github.com/jeeph12o/story-voice) · [Jeeph Packs](https://github.com/jeeph12o/jeeph-packs)
+**[Download v2.0.1](https://github.com/jeeph12o/tiktok-storyteller/releases/download/v2.0.1/story-writer-v2.0.1.zip)** · [Example script](skills/story-writer/example.md) · [TikTok pacing study](skills/story-writer/reference.md) · [Story Voice](https://github.com/jeeph12o/story-voice) · [Jeeph Packs](https://github.com/jeeph12o/jeeph-packs)
+
+**Story Writer delivers writing by default.** Recording and animation are separate options.
 
 Story Writer (formerly TikTok Storyteller) is an OpenCode skill for short stories, novels and chapters, screenplays, TikTok or Shorts scripts and long-form YouTube videos. Type `@story-writer` to choose a format and genre. You can mix genres, type your own answer, or choose **Surprise me**. The writer waits for your choice and remembers it while you work on the same story.
 
@@ -27,27 +29,20 @@ Coming from TikTok Storyteller? Remove the old `tiktok-storyteller` folder and u
 message from tomorrow. Hide two clues in the first ten seconds.
 ```
 
-For ideas only, ask for distinct premises, conflicts and payoffs. For a clean recording script, ask for "spoken lines only". [The Class Photo](skills/story-writer/example.md) shows three openings, a voiceover and eight timed shots.
+For ideas only, ask for distinct premises, conflicts and payoffs. For a clean recording script, ask for "spoken lines only". [The Class Photo](skills/story-writer/example.md) shows alternative openings, narration and a timed shot list.
 
-## Automatic Blender 3D rendering
+## Visual scripts and timing
 
-After writing a complete story in any format, Story Writer automatically renders it as a Blender 3D animation in the same task. It keeps the writing in its selected format and delivers the editable `.blend` and checked render alongside the story. Storyboards and visual previews use the same route.
+A request for an animation script, written storyboard or shot list produces text. The script describes how the characters move, what the scene looks like and where the light comes from. Each shot specifies perspective, framing, camera movement and timing. Spoken lines stay separate so you can read them straight into a microphone.
 
-Rendering uses the companion [Jeeph Packs](https://github.com/jeeph12o/jeeph-packs) skills installed beside `story-writer`:
+Give a runtime or let the story set the pace. The writer counts overlapping speech and action once and allows time for silent reactions. Timings are estimates until a recording is available.
 
-- The [Blender 3D render contract](https://github.com/jeeph12o/jeeph-packs/blob/v1.7.0/skills/jeeph-packs/references/blender-3d-render-contract.md) covers the editable scene, lighting proof and final media.
-- [Environment Shading and Finishing](https://github.com/jeeph12o/jeeph-packs/blob/v1.7.0/skills/jeeph-animation-packs-production/references/anime-environment-shading-and-finishing.md#volumetric-god-rays) covers volumetric god rays and readable shadows in every shot.
+## Optional recording and animation
 
-Install [Jeeph Packs v1.7.0 or newer](https://github.com/jeeph12o/jeeph-packs/releases/tag/v1.7.0) alongside Story Writer for automatic rendering. If rendering is blocked, Story Writer still delivers the writing and identifies the missing render and blocker. Requests limited to text, ideas, outlines, critiques, spoken lines, audio or skill maintenance skip rendering. The relative links inside `SKILL.md` point to these sibling skill folders; use the links above when reading on GitHub.
+Ask for either step independently. You can also request both.
 
-## Narration and timing
-
-Narration is optional and separate. Install [Story Voice](https://github.com/jeeph12o/story-voice) to record or prepare audio. After Story Writer delivers the story, continue in the same conversation:
-
-1. `@story-voice Read the selected script using an installed local voice. Measure the take.`
-2. `@jeeph-packs Fit the shot list to that recording at 24 fps. Keep both clues visible.`
-
-Story Writer passes the selected spoken lines to narration and the beats, shot timing, framing and available audio cues to Jeeph Packs Production. When a recording arrives later, give its measured take to Jeeph Packs so the shot timing can be refitted.
+- **Record narration:** Install [Story Voice](https://github.com/jeeph12o/story-voice). Try `Record only the selected narration and measure the take.`
+- **Create visuals:** Install [Jeeph Packs](https://github.com/jeeph12o/jeeph-packs). Try `Animate the opening shot using the approved style and lighting.` Story Writer passes along the script, shot list, confirmed preferences and available audio cues. The animation team can ask about any choices you left open.
 
 ## Separate writing skills
 
