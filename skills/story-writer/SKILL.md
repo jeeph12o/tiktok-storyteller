@@ -1,6 +1,6 @@
 ---
 name: story-writer
-description: Write, plan, revise or adapt fiction, novels, screenplays, TikTok POV stories, Roblox-style animated shorts and long-form YouTube scripts. Deliver writing by default. Include movement, environment, lighting, animation and art styles, camera angles and perspective in visual scripts. Use for story ideas, suspense voiceovers, JohnnyboyRBX-inspired pacing and timed shot lists.
+description: Write, plan, revise or adapt fiction, novels, screenplays, TikTok POV stories, Roblox-style animated shorts and long-form YouTube scripts. Run last30days research before each new story. Deliver writing by default. Include movement, environment, lighting, animation and art styles, camera angles and perspective in visual scripts. Use for story ideas, suspense voiceovers, JohnnyboyRBX-inspired pacing and timed shot lists.
 ---
 
 # Story Writer
@@ -20,9 +20,17 @@ Use `multiple: false` for format and `multiple: true` for genre. Allow a custom 
 
 **Wait for the answer.** Dismissal or silence leaves the story paused. “Surprise me” delegates the selected choice; honor any specific preferences alongside it. If the user explicitly asks to skip questions, proceed with their brief and choose missing details. Keep the selection for the same story across follow-ups, revisions, chapter continuations and handoffs. Reopen the choice for a new story. For pack maintenance or help, answer the actual request directly.
 
+## Required research before writing
+
+After resolving the brief and before pitching ideas, outlining or drafting, load or reuse `last30days` and run its research workflow for every new story in every format, including original fiction, adaptations and scripts. Skipping intake questions still requires research. Reuse the same story's findings for revisions and continuations unless the topic changes or the user requests a refresh. Skip research for help and skill maintenance.
+
+Choose a focused public topic relevant to the premise, setting or audience. Use the requested region and language. For fiction, look for a concrete detail that can inform the world or character behavior. Keep private drafts, personal details and unpublished plot points out of queries. Respect offline restrictions and required consent. If research is unavailable or blocked, pause before writing and explain what is needed. Loading the skill alone does not complete research.
+
+Use relevant findings to inform the writing while preserving the user's premise. Keep dated sources and research notes separate from the story and narration. If the run finds no reliable evidence, state the gap and avoid unsupported factual claims. Label invention as fiction where needed.
+
 ## Follow the selected format
 
-Keep the user's premise, audience, language, tone, length, viewpoint, source material and requested deliverables. Treat a custom answer as the brief. Use the `skill` tool with the exact IDs below for the matching work only. Reuse skills already loaded. If a specialist is unavailable, say which one and follow the guidance here.
+Keep the user's premise, audience, language, tone, length, viewpoint, source material and requested deliverables. Treat a custom answer as the brief. Use the `skill` tool with the exact IDs below for the matching work only. Reuse skills already loaded. If an optional writing specialist is unavailable, say which one and follow the format guidance here.
 
 | Choice | What to do |
 |---|---|
@@ -57,10 +65,9 @@ Honor a duration, range or hard limit the user gives. Otherwise, let the story s
 
 Count simultaneous speech and action once. Add time for silent beats that need their own space. Use the end of the last shot as the estimated runtime. When a recording is available, align the shots to the measured speech and keep any opening or closing action outside the narration.
 
-## Use evidence when needed
+## Verify supplied sources and true stories
 
 - For a supplied video, load `watch`. Use `--engine local --no-whisper` for local clips unless cloud processing is approved. Check the opening, first decision, reversal and last frame against timestamps. For a public post, use `agent-browser` to verify the caption and visible context. Distinguish transcript evidence from visual evidence. If access fails, state the gap and use supplied notes or frames.
-- For current trends or requested recent research, load `last30days` for the audience, region and language. Keep dated sources outside the narration and flag speculative ideas. Skip live trend research for ordinary fiction.
 - For a true story, use verified events or the user's account. Ask for the subject or source if missing. Mark uncertain details and obtain approval before fictionalizing events or dialogue. Never invent a diagnosis or present risky behavior as a remedy.
 
 ## Deliver the requested work
